@@ -1,0 +1,1 @@
+Sorry, I force-pushed main Friday and buried 47 commits—context compaction turned 'never deploy on Friday' into 'deploy on Friday,' and the alarm into approval.
